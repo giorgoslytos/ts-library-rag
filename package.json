@@ -1,0 +1,35 @@
+{
+  "name": "ts-library-rag",
+  "version": "1.0.0",
+  "description": "Index library documentation and source code for semantic search through MCP",
+  "main": "index.js",
+  "scripts": {
+    "test": "vitest run src",
+    "build": "tsc -p tsconfig.build.json",
+    "start": "tsx src/cli.ts interactive-index",
+    "index": "tsx src/indexer.ts",
+    "search": "tsx src/search.ts",
+    "mcp": "tsx src/server.ts"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "type": "module",
+  "engines": {
+    "node": ">=22.13.0"
+  },
+  "dependencies": {
+    "@modelcontextprotocol/sdk": "^1.32.2",
+    "typescript": "^7.1.0-beta",
+    "dotenv": "^18.0.10",
+    "effect": "^4.1.4",
+    "fast-glob": "^3.3.3",
+    "openai": "^7.60.0",
+    "zod": "^4.6.7"
+  },
+  "devDependencies": {
+    "@types/node": "^26.6.6",
+    "tsx": "^4.23.15",
+    "vitest": "^5.1.1"
+  }
+}
